@@ -1,0 +1,23 @@
+# Virtual environment
+.venv/
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Streamlit
+.streamlit/
+
+# Environment
+.env
+.env.local
+
+# OS / Editor
+.DS_Store
+.idea/
+.vscode/
+*.sw?
